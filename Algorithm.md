@@ -14,9 +14,9 @@
 >
 > ![f4]
 
-[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\tilde{\mathbf{P}}^a=[(k-1)\mathbf{I}+(\mathbf{Y}^b)^T\mathbf{R}^{-1}\mathbf{Y}^b]^{-1} 
+[f2]: http://chart.apis.google.com/chart?cht=tx&chl=\tilde{\mathbf{P}}^a=[(k-1)\mathbf{I}%2B(\mathbf{Y}^b)^T\mathbf{R}^{-1}\mathbf{Y}^b]^{-1} 
 [f3]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{\mathbf{w}}^a=\tilde{\mathbf{P}}^a(\mathbf{Y}^b)^T\mathbf{R}^{-1}(\mathbf{y}^o-\bar{\mathbf{y}}^b) 
-[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{\mathbf{x}}^a=\bar{\mathbf{x}}^b+\mathbf{X}^b\bar{\mathbf{w}}^a
+[f4]: http://chart.apis.google.com/chart?cht=tx&chl=\bar{\mathbf{x}}^a=\bar{\mathbf{x}}^b%2B\mathbf{X}^b\bar{\mathbf{w}}^a
 
 3. then the analysis ensemble perturbations ![f5] are calculated
 
